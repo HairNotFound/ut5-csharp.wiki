@@ -29,4 +29,5 @@ Pizarra: [Práctica V · Pizarra Scrum](https://github.com/orgs/HairNotFound/pro
 - [[Reparto de tareas|Reparto-de-tareas]]
 - [[Flujo de trabajo|Flujo-de-trabajo]]
 - [[Definición de hecho|Definicion-de-hecho]]
-- [[Sprints]]
+- [[Cómo trabajamos|Sprints]]
+- [[Enlaces de los pull requests|Enlaces-de-pull-requests]]
