@@ -22,7 +22,7 @@ Wiki del equipo para la Práctica V (Herramientas colaborativas) de Entornos de 
 | [ut5-web](https://github.com/HairNotFound/ut5-web) | Web responsive de 3 páginas |
 | [ut5-sql](https://github.com/HairNotFound/ut5-sql) | 35 consultas sobre la base de datos de Steam |
 
-Pizarra: [Práctica V · Pizarra Scrum](https://github.com/orgs/HairNotFound/projects/1)
+Pizarra: [Práctica V · Pizarra Scrum](https://github.com/orgs/HairNotFound/projects/2)
 
 ## Páginas
 
